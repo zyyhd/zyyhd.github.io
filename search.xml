@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>博客第一篇</title>
-    <url>/2024/06/24/%E5%8D%9A%E5%AE%A2%E7%AC%AC%E4%B8%80%E7%AF%87/</url>
-    <content><![CDATA[]]></content>
-  </entry>
-  <entry>
     <title>第一篇日记</title>
     <url>/2024/06/25/%E6%97%A5%E8%AE%B0/</url>
     <content><![CDATA[]]></content>
@@ -26,5 +21,10 @@
         <tag>总结</tag>
         <tag>年总</tag>
       </tags>
+  </entry>
+  <entry>
+    <title>博客第一篇</title>
+    <url>/2024/06/24/%E5%8D%9A%E5%AE%A2%E7%AC%AC%E4%B8%80%E7%AF%87/</url>
+    <content><![CDATA[]]></content>
   </entry>
 </search>
